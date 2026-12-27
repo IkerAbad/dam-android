@@ -14,7 +14,7 @@ Es un proyecto de recuperación de diciembre de 2022; el commit original lo marc
 
 ## Estado
 
-No he podido compilarla ni ejecutarla en este entorno (no hay Android SDK). Para probarla, abre la carpeta en Android Studio y ejecuta el módulo `app`.
+GitHub Actions compila la app en cada cambio. Para probarla, abre la carpeta en Android Studio y ejecuta el módulo `app`.
 
 ---
 

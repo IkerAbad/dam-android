@@ -9,7 +9,7 @@ App Android en Kotlin (marzo-mayo de 2023, ciclo de DAM) que busca películas en
 - Llamada a la API con Retrofit y Moshi (`services/ApiServices.kt`).
 - `minSdk 24`, `compileSdk 33`.
 
-No he podido compilarla ni ejecutarla aquí: no tengo el SDK de Android en mi entorno de revisión. Además, el servicio de `imdb-api.com` pedía una clave propia y no sé si sigue funcionando.
+GitHub Actions compila la app en cada cambio. El servicio de `imdb-api.com` pide una clave propia y puede que ya no funcione.
 
 ## Cómo probarlo
 
@@ -32,7 +32,7 @@ An Android app in Kotlin (March to May 2023, DAM vocational course) that searche
 - API call with Retrofit and Moshi (`services/ApiServices.kt`).
 - `minSdk 24`, `compileSdk 33`.
 
-I could not build or run it here: I do not have the Android SDK in my review environment. Also, the `imdb-api.com` service needed its own key and I do not know whether it still works.
+GitHub Actions builds the app on every change. The `imdb-api.com` service needs its own key and may no longer work.
 
 ## Trying it
 
