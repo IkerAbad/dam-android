@@ -16,7 +16,7 @@ Aplicaciones Android en Kotlin hechas en el ciclo de DAM, en orden cronológico:
 | [`Android_Entrega11_bis`](Android_Entrega11_bis/) | App Android en Kotlin (mayo de 2023, ciclo de DAM) que busca álbumes de música en la API pública de búsqueda de iTunes y muestra su carátula, título y artista. Es una segunda versión de [Android_Entrega11](https://github.com/IkerAbad/Android_Entrega11), que hacía lo mismo con películas. | 2023-05 |
 | [`PMDM_Junio_Android`](PMDM_Junio_Android/) | App Android en Kotlin (mayo de 2023, ciclo de DAM, módulo de programación multimedia y dispositivos móviles). El nombre de la aplicación es "Ordinaria 2023" y trata de un catálogo de películas. | 2023-05 |
 
-Cada carpeta conserva su propio README, licencia y `.gitignore`. El historial de commits de cada proyecto original está incluido en este repositorio.
+Cada carpeta conserva su propio README, licencia y `.gitignore`. El historial de commits de cada proyecto original está incluido en este repositorio. La licencia MIT no cubre `RecuperacionAndroidfull`, que es código del profesor.
 
 ---
 
@@ -36,4 +36,4 @@ Android apps in Kotlin from my DAM course, in chronological order: lists, local 
 | [`Android_Entrega11_bis`](Android_Entrega11_bis/) | An Android app in Kotlin (May 2023, DAM vocational course) that searches for music albums in the public iTunes Search API and shows their cover, title and artist. It is a second version of [Android_Entrega11](https://github.com/IkerAbad/Android_Entrega11), which did the same with movies. | 2023-05 |
 | [`PMDM_Junio_Android`](PMDM_Junio_Android/) | An Android app in Kotlin (May 2023, DAM vocational course, mobile development module). The app is named "Ordinaria 2023" and is a movie catalogue. | 2023-05 |
 
-Each folder keeps its own README, license and `.gitignore`. The commit history of every original project is included in this repository.
+Each folder keeps its own README, license and `.gitignore`. The commit history of every original project is included in this repository. The MIT license does not cover `RecuperacionAndroidfull`, which is my teacher's code.
